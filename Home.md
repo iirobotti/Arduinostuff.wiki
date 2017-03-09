@@ -666,7 +666,7 @@ void loop() {
 }
 ```
 
-#ROBOTTIKASI
+#ROBOTTIKÄSI
 ```
 #include <Servo.h>
 
@@ -710,10 +710,10 @@ void loop() {
   switch(mode){
     case 1 :  //  program robot arm. 1 press to remember position. 2 presses to progress next case 2 replay mode
               // analogRead(pin) that reads poteniometers on training arm
-        PosArm[0] = map(analogRead(14),480,1024,180,90); // map (480,1024 value from potentiometer to 180,90 value sent to servo)
-        PosArm[1] = map(analogRead(15),180,1000,130,10);
-        PosArm[2] = map(analogRead(16),950,400,80,10);
-        PosArm[3] = map(analogRead(17),0,1024,180,10);
+        PosArm[0] = map(analogRead(14),480,1023,180,90); // map (480,1024 value from potentiometer to 180,90 value sent to servo)
+        PosArm[1] = map(analogRead(15),500,1000,130,1);
+        PosArm[2] = map(analogRead(16),950,400,110,10);
+        PosArm[3] = map(analogRead(17),0,1023,180,10);
         MoveArm();                          // call method  
         if(buttonPress == 1){               // flag set by interupt when button is pressed          
              buttonPress = 0;               // reset flag 
